@@ -1,0 +1,8 @@
+{
+  "name": "VidyaKosh — Student Notes Directory & AI PDF Study Studio",
+  "description": "A pan-Indian multilingual student directory and AI PDF studio featuring auto-summaries, flashcards, MCQs, competitive exam mock tests, doubt solving, collaborative study spaces, and Notion/Markdown export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
